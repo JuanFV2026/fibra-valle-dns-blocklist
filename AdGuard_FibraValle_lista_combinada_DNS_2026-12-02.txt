@@ -11,7 +11,7 @@
 
 ! ===== LISTADO 1: DOMINIOS WEB =====
 ||0-casino.oahu.top^
-0-casinos.org
+||0-casinos.org^
 ||voxpopuli.digital^
 ||0-memocasino.com^
 ||0-romancasino.com^
