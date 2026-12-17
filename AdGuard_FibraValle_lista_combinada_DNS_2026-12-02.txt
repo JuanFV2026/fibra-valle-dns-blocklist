@@ -10,6 +10,7 @@
 ! ADVERTENCIA: El filtrado DNS bloquea hostnames completos; no bloquea rutas, archivos ni parametros URL.
 
 ! ===== LISTADO 1: DOMINIOS WEB =====
+||namecheap.com^
 ||0-casino.oahu.top^
 ||0-casinos.org^
 ||0-memocasino.com^
